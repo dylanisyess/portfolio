@@ -3,7 +3,7 @@
 High school junior at Arcadia High School (Class of 2028) · Arcadia, CA
 Interests: guidance, navigation & control (GNC) and robotics for space
 
-[Parakeat repo](https://github.com/dylanisyess/Parakeat) · [Astraknot](https://astraknot.netlify.app) · [After the Storm](https://after-the-storm.streamlit.app/) · [LinkedIn](https://www.linkedin.com/in/dylan-lin-dev) · [stinkydofu.dev](https://stinkydofu.dev)
+[Parakeat repo](https://github.com/dylanisyess/Parakeat) · [Astraknot](https://astraknot.netlify.app) · [After the Storm](https://after-the-storm.streamlit.app/) · [LinkedIn](https://www.linkedin.com/in/dylan-lin-dev)
 
 ---
 
